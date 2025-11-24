@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "vZPzWJII1nnvQYO8fRc50aRfNWiUhEyZTqJ3/qcceiZO+x7saCOCs+Nm4G+M7WkkdZu+P0qrHucVLqKEhj1l7Q==",
+  "success": false,
+  "projectFilePath": "C:\\Users\\user\\Source\\Repos\\WPF_diakNyilvantarto\\WPF_diakNyilvantarto\\WPF_diakNyilvantarto.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1105",
+      "level": "Error",
+      "message": "Unable to read project information for 'WPF_diakNyilvantarto': Invalid framework identifier ''."
+    }
+  ]
+}

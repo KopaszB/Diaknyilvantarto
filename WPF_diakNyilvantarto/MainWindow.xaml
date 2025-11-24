@@ -1,0 +1,132 @@
+﻿<Window x:Class="WPF_diakNyilvantarto.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPF_diakNyilvantarto"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="1020" MinWidth="250" 
+        WindowStartupLocation="CenterScreen" Background="#F0F0F0">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <!-- A felső rész -->
+        <WrapPanel Margin="0 0 0 10" Grid.Row="0" 
+                   VerticalAlignment="Top" 
+                   ItemHeight="auto">
+
+            <!-- Név -->
+            <StackPanel Width="180" Margin="5">
+                <TextBlock Text="Név:" 
+                           FontWeight="SemiBold" 
+                           Foreground="#333"/>
+                <TextBox x:Name="txtNev" 
+                         Margin="0 5 0 0"
+                         Padding="6"
+                         Background="White" 
+                         BorderBrush="#ccc" 
+                         BorderThickness="1"
+                         />
+            </StackPanel>
+
+            <!-- Életkor -->
+            <StackPanel Width="100" Margin="5">
+                <TextBlock Text="Életkor:"
+                           FontWeight="SemiBold" 
+                           Foreground="#333"/>
+                <TextBox x:Name="txtEletkor" 
+                         Margin="0 5 0 0"
+                         Padding="6"
+                         Background="White" 
+                         BorderBrush="#ccc" 
+                         BorderThickness="1"/>
+            </StackPanel>
+
+            <!-- Osztály -->
+            <StackPanel Width="100" Margin="5">
+                <TextBlock Text="Osztály:" 
+                           FontWeight="SemiBold" 
+                           Foreground="#333"/>
+                <TextBox x:Name="txtOsztaly" 
+                         Margin="0 5 0 0" 
+                         Padding="6"
+                         Background="White" 
+                         BorderBrush="#ccc" 
+                         BorderThickness="1"/>
+            </StackPanel>
+
+            <!-- Gombok -->
+            <WrapPanel Margin="10 20 0 0" HorizontalAlignment="Center">
+                <Button Content="Hozzáadás" 
+                        Width="100" 
+                        Margin="5" 
+                        Background="#4C8BF5" 
+                        Foreground="White" 
+                        FontWeight="SemiBold"
+                        Padding="6" 
+                        BorderThickness="2" 
+                        Cursor="Hand"
+                        BorderBrush="#CCCCCC"
+                        Click="Button_Click_Add"
+                        />
+                <Button Content="Módosítás" 
+                        Width="100" Margin="5" 
+                        Background="#4C8BF5" 
+                        Foreground="White" 
+                        FontWeight="SemiBold"
+                        Padding="6" 
+                        BorderThickness="2" 
+                        Cursor="Hand"
+                        BorderBrush="#CCCCCC"
+                        Click="Button_Click_Update"/>
+                <Button Content="Törlés" 
+                        Width="100" 
+                        Margin="5"
+                        Background="#4C8BF5" 
+                        Foreground="White" 
+                        FontWeight="SemiBold"
+                        Padding="6" 
+                        BorderThickness="2" 
+                        Cursor="Hand"
+                        BorderBrush="#CCCCCC"
+                        Click="Button_Click_Delete"/>
+                <Button Content="Frissítés" 
+                        Width="100" 
+                        Margin="5" 
+                        Background="#4C8BF5" 
+                        Foreground="White" 
+                        FontWeight="SemiBold"
+                        Padding="6" 
+                        BorderThickness="2" 
+                        Cursor="Hand"
+                        BorderBrush="#CCCCCC"
+                        Click="Button_Click_Refresh"/>
+                <Button Content="Keresés" 
+                        Width="100" 
+                        Margin="5" 
+                        Background="#4C8BF5" 
+                        Foreground="White" 
+                        FontWeight="SemiBold"
+                        Padding="6" 
+                        BorderThickness="2" 
+                        Cursor="Hand"
+                        BorderBrush="#CCCCCC"
+                        Click="Button_Click_Search"/> 
+            </WrapPanel>
+        </WrapPanel>
+        <!-- Alsó rész  -->
+        <DataGrid x:Name="diakGrid"
+                  Grid.Row="1"
+                  AutoGenerateColumns="True"
+                  IsReadOnly="True"
+                  SelectionMode="Single"
+                  SelectionChanged="diakGrid_SelectionChanged"
+                  ColumnWidth="auto"
+                  />
+
+
+
+    </Grid>
+</Window>
